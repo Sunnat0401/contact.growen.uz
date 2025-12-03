@@ -13,9 +13,9 @@ export function Footer({ lang }: FooterProps) {
 
   const footerLinks = [
     { key: "contact", href: "/contact", label: t.footer.links.contact },
-    { key: "privacy", href: "https://growen.uz/privacy", label: t.footer.links.privacy },
-    { key: "terms", href: "https://growen.uz/terms", label: t.footer.links.terms },
-    { key: "support", href: "https://growen.uz/support", label: t.footer.links.support },
+    { key: "privacy", href: "https://www.growen.uz/", label: t.footer.links.privacy },
+    { key: "terms", href: "https://www.growen.uz/", label: t.footer.links.terms },
+    { key: "support", href: "https://www.growen.uz/", label: t.footer.links.support },
   ] as const;
 
   return (

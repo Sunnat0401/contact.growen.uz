@@ -18,13 +18,13 @@ export function Header({ currentLang, onLanguageChange }: HeaderProps) {
   const t = translations[currentLang];
 
   const navItems = [
-    { href: "/", label: t.nav.home, isExternal: false },
+    { href: "https://www.growen.uz/", label: t.nav.home, isExternal: false },
     { href: "/contact", label: t.nav.contact, isExternal: false },
   ];
 
   const externalItems = [
-    { label: t.nav.features, url: "https://growen.uz/features" },
-    { label: t.nav.about, url: "https://growen.uz/about" },
+    { label: t.nav.features, url: "https://www.growen.uz/" },
+    { label: t.nav.about, url: "https://www.growen.uz/" },
   ];
 
   const isActive = (href: string) => {
